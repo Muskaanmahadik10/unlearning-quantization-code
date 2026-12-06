@@ -11,6 +11,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-4661-5276"
   - family-names: Dang
     given-names: Jr-Fong
+    orcid: "https://orcid.org/0000-0003-1034-677X"
 repository-code: "https://github.com/Muskaanmahadik10/unlearning-quantization-code"
 license: MIT
 version: v2.1-review
@@ -34,6 +35,7 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0005-0412-3571"
     - family-names: Dang
       given-names: Jr-Fong
+      orcid: "https://orcid.org/0000-0003-1034-677X"
   journal: "The Journal of Supercomputing"
   status: submitted
   year: 2026
