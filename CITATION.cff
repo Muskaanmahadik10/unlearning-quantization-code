@@ -1,12 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this code or its provenance records, please cite the article and this repository."
-title: "Code and provenance records for: Evaluating Machine Unlearning under Quantization: Layerwise Diagnostics, Execution Comparisons and Manufacturing Knowledge Revision"
+title: "Code and provenance records: machine unlearning under quantization"
 type: software
 authors:
   - family-names: Mahadik
     given-names: Muskaan
+    orcid: "https://orcid.org/0009-0005-0412-3571"
   - family-names: Kuo
     given-names: Tsai-Chi
+    orcid: "https://orcid.org/0000-0002-4661-5276"
   - family-names: Dang
     given-names: Jr-Fong
 repository-code: "https://github.com/Muskaanmahadik10/unlearning-quantization-code"
@@ -17,19 +19,21 @@ keywords:
   - machine unlearning
   - quantization
   - large language models
-  - layerwise diagnostics
-  - manufacturing knowledge graph
+  - layerwise sensitivity
+  - mixed precision
   - reproducibility
 preferred-citation:
   type: article
-  title: "Evaluating Machine Unlearning under Quantization: Layerwise Diagnostics, Execution Comparisons and Manufacturing Knowledge Revision"
+  title: "Selective Precision Protection and Packed Execution in Quantized Language Models after Machine Unlearning"
   authors:
-    - family-names: Mahadik
-      given-names: Muskaan
     - family-names: Kuo
       given-names: Tsai-Chi
+      orcid: "https://orcid.org/0000-0002-4661-5276"
+    - family-names: Mahadik
+      given-names: Muskaan
+      orcid: "https://orcid.org/0009-0005-0412-3571"
     - family-names: Dang
       given-names: Jr-Fong
-  journal: "Journal of Manufacturing Systems"
+  journal: "The Journal of Supercomputing"
   status: submitted
   year: 2026
