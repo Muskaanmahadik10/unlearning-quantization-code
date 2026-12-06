@@ -81,7 +81,7 @@ The cluster and notebook code is archived exactly as it ran. It contains the ori
 
 ## Citation
 
-If you use this code or its provenance records, please cite the article and this repository. Citation details are in [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button uses it). The version reviewed with the earlier manuscript is tagged `v2.1-review`. Since then only this README, and its checksum in `FILE_MANIFEST.csv`, have changed.
+If you use this code or its provenance records, please cite the article and this repository. Citation details are in [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button uses it). The version reviewed with the earlier manuscript is tagged `v2.1-review`. Since then only this README and `CITATION.cff`, and their checksums in `FILE_MANIFEST.csv`, have changed.
 
 ## Licence
 
